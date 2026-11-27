@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>站滿台灣 Station Taiwan 支援</title>
+  <style>
+    :root {
+      --ground: #D9E3D8;
+      --paper: #F3E9C9;
+      --paper-edge: #C9BC95;
+      --paper-chip: #E6DCBA;
+      --ink: #1A2620;
+      --green: #17402F;
+      --muted: #354A40;
+      --seal: #B23A2E;
+      --seal-dark: #8E2B21;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 14px 48px;
+      background-color: var(--ground);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans CNS", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .ticket-card {
+      position: relative;
+      max-width: 760px;
+      margin: 0 auto;
+      background-color: var(--paper);
+      border: 1px solid var(--paper-edge);
+      border-radius: 14px;
+      padding: 28px 22px 36px;
+      box-shadow: 0 4px 0 var(--paper-edge);
+    }
+
+    @media (min-width: 640px) {
+      body {
+        padding: 36px 24px 64px;
+      }
+
+      .ticket-card {
+        padding: 40px 44px 48px;
+      }
+
+      .ticket-card::before,
+      .ticket-card::after {
+        content: "";
+        position: absolute;
+        top: 156px;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background-color: var(--ground);
+        border: 1px solid var(--paper-edge);
+      }
+
+      .ticket-card::before {
+        left: -13px;
+        clip-path: inset(0 0 0 50%);
+      }
+
+      .ticket-card::after {
+        right: -13px;
+        clip-path: inset(0 50% 0 0);
+      }
+    }
+
+    .draft-notice {
+      margin: 0 0 28px;
+      padding: 16px 18px;
+      background-color: #FAF3DF;
+      border-left: 5px solid var(--seal);
+      border-top: 1px solid var(--paper-edge);
+      border-right: 1px solid var(--paper-edge);
+      border-bottom: 1px solid var(--paper-edge);
+      border-radius: 8px;
+    }
+
+    .draft-notice p {
+      margin: 0;
+    }
+
+    .draft-notice p + p {
+      margin-top: 10px;
+    }
+
+    .draft-title {
+      color: var(--seal-dark);
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      color: var(--green);
+      font-size: 1.75rem;
+      line-height: 1.35;
+      letter-spacing: 0.02em;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--green);
+      font-size: 1.3rem;
+      line-height: 1.4;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      color: var(--green);
+      font-size: 1.06rem;
+      line-height: 1.45;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 16px;
+      padding-left: 1.4em;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li > ul,
+    li > ol {
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+
+    .meta-list {
+      margin: 0 0 22px;
+      padding: 14px 18px 14px 34px;
+      background-color: #EFE4C0;
+      border: 1px dashed var(--paper-edge);
+      border-radius: 10px;
+    }
+
+    .meta-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    hr {
+      border: 0;
+      border-top: 2px dashed var(--paper-edge);
+      margin: 30px 0;
+    }
+
+    strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.92em;
+      color: var(--green);
+      background-color: var(--paper-chip);
+      padding: 1px 6px;
+      border-radius: 5px;
+      word-break: break-word;
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        padding: 0;
+      }
+
+      .ticket-card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+
+      .ticket-card::before,
+      .ticket-card::after {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="ticket-card">
+    <h1>站滿台灣 Station Taiwan 支援</h1>
+    <p>站滿台灣讓你到台灣的火車站剪票打卡、收集車站章，點亮每一站的地盤，把台灣一塊一塊填滿。</p>
+
+    <h2>常見問題</h2>
+    <h3>為什麼要開定位？</h3>
+    <p>剪票時要確認你真的在車站附近。App 只在你使用時讀取位置，不會在背景追蹤你。</p>
+    <h3>到了車站卻剪不了票？</h3>
+    <p>請確認已允許定位、手機有網路，並站在車站範圍內等定位穩定幾秒再試。沒網路時，剪票會先存在手機，連上網路後自動補送。</p>
+    <h3>換手機怎麼保留進度？</h3>
+    <p>在 App 的「設定」用「使用 Apple 登入」綁定帳號，換新手機後用同一個 Apple 帳號登入即可還原。</p>
+    <h3>怎麼刪除帳號和資料？</h3>
+    <p>在 App 的「設定」選擇「刪除帳號和所有資料」。詳細說明見<a href="privacy.html">隱私權政策</a>。</p>
+
+    <h2>聯絡我們</h2>
+    <p>有問題、建議或發現錯誤，請寫信到 <a href="mailto:laiwenchuan1992@gmail.com">laiwenchuan1992@gmail.com</a>。</p>
+    <p><a href="privacy.html">隱私權政策</a></p>
+  </main>
+</body>
+</html>
