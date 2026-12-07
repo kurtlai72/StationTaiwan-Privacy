@@ -202,8 +202,8 @@
     <h1>站滿台灣 Station Taiwan 隱私權政策</h1>
 
     <ul class="meta-list">
-      <li><strong>最後更新日期</strong> 2026-12-02</li>
-      <li><strong>生效日期</strong> 2026-12-02</li>
+      <li><strong>最後更新日期</strong> 2026-12-04</li>
+      <li><strong>生效日期</strong> 2026-12-03</li>
       <li><strong>開發者</strong> 站滿台灣開發團隊（開發者：WEN CHUAN LAI）</li>
       <li><strong>聯絡信箱</strong> <a href="mailto:laiwenchuan1992@gmail.com">laiwenchuan1992@gmail.com</a></li>
     </ul>
@@ -214,9 +214,31 @@
     <section aria-labelledby="sec-1">
       <h2 id="sec-1">一、我們收集哪些資料，以及如何使用</h2>
       <h3>1. 定位與打卡</h3>
-      <p>允許定位後，鐵道地圖在前景更新你的位置，讓地圖顯示或跟隨你目前的位置。捷運地圖在前景使用定位來選擇城市。這兩項地圖功能在手機上處理定位。</p>
-      <p>送出剪票時，App 會把車站、剪票時間、當次選用的精確座標、水平精度、可取得的速度、是否為模擬定位或來自外接配件、平台及 App 版本送到伺服器。若地圖已持續定位，開始剪票時會保留最近 60 秒內的樣本，並加上剪票時取得的近期樣本一併送出，總共最多 10 筆。每筆樣本包含座標、精度和時間。</p>
-      <p>這些資料用來判斷你是否到站、偵測異常定位及推算搭過的路段。伺服器會保存已受理的剪票嘗試及判定，包括未成功的剪票。自伺服器收到剪票起，詳細定位資料（當次座標、精度、速度及定位來源標記）保存 90 天，到期自動清除。近期定位樣本於防作弊分析時即時使用，打卡資料表不保存這批樣本。清除詳細定位後，剪票紀錄保留站點、時間及集章所需資訊，直到你刪除帳號。離線時，待送剪票先存在手機，有網路後補送。</p>
+      <p>允許定位後，App 會在前景地圖顯示或跟隨你的位置。實景地圖以藍點標示你目前的位置，捷運地圖也會用定位選擇城市。便利商店、古蹟、公車站牌和郵局等地點地圖，會高亮目前落在打卡範圍內的最近地點標記。藍點、跟隨和範圍提示皆在手機上處理。單純瀏覽地圖時，App 不會為這些功能把定位傳給站滿台灣的伺服器。</p>
+      <p>送出剪票或地點打卡時，App 會把地點識別碼、打卡時間、當次選用的精確座標、水平精度、可取得的速度、是否為模擬定位或來自外接配件、平台及 App 版本送到伺服器。若地圖已持續定位，開始打卡時會保留最近 60 秒內的樣本，並加上打卡時取得的近期樣本一併送出，總共最多 10 筆。每筆樣本包含座標、精度和時間。</p>
+      <p>若開啟「順便打卡範圍內的其他地點」，App 會在同一筆打卡請求附上此選項。主打卡通過後，伺服器用這筆請求的定位找出各自打卡範圍內的其他現役地點，包含同一張及不同地圖，按距離由近至遠驗證最多 20 個。每個地點通過後才發順便章。這些章會記入你的集章進度，可由好友查看，也可用來解鎖成就。站長及各地圖稱號只計主打卡。順便打卡沿用同一筆請求，無須為其他地點另外上傳定位。這個選項預設開啟，可在 App 設定關閉。</p>
+      <p>這些資料用來判斷你是否到達打卡地點、偵測異常定位及推算搭過的路段。伺服器會保存已受理的打卡嘗試及判定，包括未成功的打卡。自伺服器收到打卡起，詳細定位資料（當次座標、精度、速度及定位來源標記）保存 90 天，到期自動清除。近期定位樣本於防作弊分析時即時使用，打卡資料表不保存這批樣本。清除詳細定位後，打卡紀錄保留地點、時間及集章所需資訊，直到你刪除帳號。離線時，待送打卡先存在手機，有網路後補送。</p>
+      <details lang="en">
+        <summary>Location and check-ins</summary>
+        <p>With location permission, the app can show or follow your position while a map is open in the foreground. Maps with a geographic basemap show your current position as a blue dot. The metro map also uses your location to select a city. On place maps such as convenience stores, heritage sites, bus stops, and post offices, the app highlights the nearest marker whose check-in area you are in. Your phone handles the blue dot, following, and range indicators locally. Browsing maps does not send your location to Station Taiwan’s servers for these features.</p>
+        <p>When you submit a check-in, the app sends the place ID, check-in time, precise coordinates selected for that check-in, horizontal accuracy, speed if available, simulated or accessory location flags, platform, and app version to the server. If the map was already tracking location, the app retains fixes from the last 60 seconds when you start a check-in and may send them along with new fixes, up to 10 in all. Each fix includes coordinates, accuracy, and time.</p>
+        <p>If “Also check in at other places within range” is enabled, the app includes that option in the same check-in request. Once the primary check-in is accepted, the server uses that request’s location to find other active places whose check-in areas contain you, on the same map or across maps. It checks up to 20 places, nearest first, and awards an additional stamp for each place that passes verification. Friends can see these stamps in your collection progress, and the stamps can help unlock achievements. Station master and other map titles count only primary check-ins. The additional check-ins use the same request and require no separate location uploads. This option is on by default and can be turned off in the app’s settings.</p>
+        <p>The server uses this information to validate check-ins, detect unusual location data, and infer the railway segments you travelled. It keeps processed check-in attempts and their outcomes, including unsuccessful attempts. Detailed location information (the selected coordinates, accuracy, speed, and location-source flags) is kept for 90 days from receipt and then automatically deleted. Recent fixes are used for fraud checks during processing and are not stored in the check-in table. After detailed location information is deleted, place, time, and stamp collection information remain until you delete your account. Offline check-ins are queued on your phone and sent when a connection is available.</p>
+      </details>
+      <details lang="ja">
+        <summary>位置情報とチェックイン</summary>
+        <p>位置情報の利用を許可すると、アプリは前面で開いている地図に現在地を表示し、移動に合わせて地図を追従させることができます。実際の地図上では現在地を青い点で表示します。メトロマップでは都市の選択にも位置情報を使用します。コンビニ、文化財、バス停、郵便局などのマップでは、チェックイン範囲内にいるスポットのうち、最も近いマーカーを強調表示します。青い点の表示、追従、範囲の案内は端末上で処理します。地図を閲覧するだけで、これらの機能のために位置情報が Station Taiwan のサーバーに送信されることはありません。</p>
+        <p>チェックインを送信すると、スポット ID、チェックイン時刻、その際に使用する正確な座標、水平精度、取得できた場合は速度、シミュレーションまたは外部アクセサリによる測位かどうか、プラットフォーム、アプリのバージョンがサーバーに送信されます。地図がすでに測位を続けていた場合、チェックイン開始前の直近60秒間の測位サンプルを保持し、新たに取得したサンプルと合わせて最大10件を送信します。各サンプルには座標、精度、測位時刻が含まれます。</p>
+        <p>「範囲内のほかのスポットにもチェックイン」を有効にすると、その設定も同じチェックインリクエストに含まれます。メインのチェックインが承認されると、サーバーはそのリクエストの位置情報を使い、同じマップや別のマップで現在地が各チェックイン範囲内にある有効なスポットを探します。近い順に最大20件を確認し、承認されたスポットごとにスタンプを付与します。獲得したスタンプは収集の進捗に反映され、フレンドからも閲覧でき、実績の解除にも使われます。駅長などの各マップの称号の集計には、メインのチェックインのみが使われます。ほかのスポットにも同じリクエストを使うため、位置情報が別途送信されることはありません。この設定は初期状態で有効で、アプリの設定からオフにできます。</p>
+        <p>これらの情報は、チェックインの確認、異常な測位の検出、利用した鉄道区間の推定に使います。サーバーには処理したチェックインとその判定が、失敗したものも含めて記録されます。詳しい位置情報（使用した座標、精度、速度、測位元の情報）は、サーバーが受信してから90日間保存した後、自動で削除されます。直近の測位サンプルは処理時の不正防止チェックに使われ、チェックインのデータベーステーブルには保存されません。詳しい位置情報の削除後は、スポット、時刻、スタンプの収集に必要な情報がアカウント削除まで残ります。オフライン時のチェックインは端末に一時保存し、接続が回復してから送信します。</p>
+      </details>
+      <details lang="ko">
+        <summary>위치 및 체크인</summary>
+        <p>위치 접근을 허용하면 앱은 화면에 열려 있는 지도에서 현재 위치를 표시하거나 위치를 따라 지도를 움직여요. 실제 지도에서는 현재 위치가 파란 점으로 표시돼요. 메트로 지도에서는 위치 정보를 이용해 도시도 선택해요. 편의점, 문화유산, 버스 정류장, 우체국 등의 지도에서는 현재 체크인 범위 안에 있는 장소 중 가장 가까운 곳의 표시를 강조해요. 파란 점 표시, 위치 따라가기, 체크인 범위 안내는 휴대전화에서 처리해요. 지도를 보기만 할 때는 이러한 기능을 위해 위치 정보를 Station Taiwan 서버로 보내지 않아요.</p>
+        <p>체크인을 보내면 장소 ID, 체크인 시각, 해당 체크인에 사용한 정확한 좌표, 수평 정확도, 확인 가능한 경우의 속도, 모의 위치 또는 외부 액세서리 사용 여부, 플랫폼, 앱 버전을 서버에 보내요. 지도에서 이미 위치를 계속 확인하고 있었다면 체크인 시작 전 최근 60초 동안의 위치 측정값을 보관하고 새로 측정한 값과 함께 최대 10개까지 보내요. 각 측정값에는 좌표, 정확도, 측정 시각이 들어 있어요.</p>
+        <p>‘범위 안의 다른 장소에도 체크인’을 켜면 앱은 같은 체크인 요청에 이 옵션을 포함해요. 기본 체크인이 승인되면 서버는 그 요청에 담긴 위치를 사용해 같은 지도와 다른 지도에서 각각의 체크인 범위 안에 있는 유효한 장소를 찾아요. 가까운 순서대로 최대 20곳을 확인해 승인된 장소마다 스탬프를 지급해요. 이 스탬프는 수집 진행 상황에 포함되어 친구도 볼 수 있고 업적 달성에도 쓰일 수 있어요. 역장 등 각 지도의 칭호에는 기본 체크인만 반영돼요. 추가 체크인에도 같은 요청을 사용하므로 위치를 별도로 보내지 않아요. 이 옵션은 기본으로 켜져 있고 앱 설정에서 끌 수 있어요.</p>
+        <p>이 정보는 체크인 확인, 비정상적인 위치 정보 감지, 이용한 철도 구간 추정에 사용해요. 서버는 실패한 경우를 포함해 처리한 체크인 시도와 판정 결과를 저장해요. 사용한 좌표, 정확도, 속도, 위치 출처 표시 등 상세 위치 정보는 서버가 받은 날부터 90일 동안 보관한 뒤 자동으로 삭제해요. 최근 위치 측정값은 처리 중 부정행위를 확인하는 데 쓰고 체크인 데이터베이스 테이블에는 저장하지 않아요. 상세 위치 정보가 삭제된 뒤에는 장소, 시각, 스탬프 수집에 필요한 정보가 계정 삭제 시까지 남아요. 오프라인 체크인은 휴대전화에 임시로 저장했다가 연결이 복구되면 보내요.</p>
+      </details>
       <h3>2. 帳號、收集進度與行程</h3>
       <p>首次需要連線使用帳號功能時，Supabase Auth 會建立匿名帳號並分配帳號 ID。伺服器以此 ID 關聯剪票紀錄、車站章、路段、成就、站長紀錄、同意的政策版本與時間，以及「用於統計報告」設定。後端的行程改線服務收到變更時，會保存兩個打卡站之間的路線選擇，重新計算經過站與路段。</p>
       <p>你可在設定使用「使用 Apple 登入」綁定帳號，或用同一個 Apple 帳號登入以還原進度。App 不主動向 Apple 要求姓名或電子郵件。Apple 會提供使用者識別碼，登入憑證也可能包含電子郵件地址。如使用 Apple 的「隱藏我的電子郵件」，該地址會是轉寄地址。App 將憑證交給 Supabase Auth 處理登入或綁定。帳號、剪票紀錄和收集進度保存至你刪除帳號為止，並於你提出刪除後 30 天內清除。</p>
@@ -230,12 +252,52 @@
       <p>同意本政策後，App 才會啟動 Google AdMob。列表頁可能顯示橫幅廣告，你也可自行選擇觀看獎勵廣告。App 第一次嘗試載入獎勵廣告時，若尚未決定追蹤權限，會透過 Apple 的「App 追蹤透明度」（ATT）詢問。橫幅廣告可能在這次詢問前載入。</p>
       <p>你允許追蹤後，Google 廣告 SDK 可使用裝置的廣告識別碼（IDFA）投放個人化廣告，這屬於跨 App 追蹤。尚未允許時，SDK 不會使用 IDFA，仍可能顯示廣告。拒絕追蹤不影響剪票或集章。App 不會將車站或 GPS 座標交給 AdMob。Google SDK 仍可能依其設定處理 IP 位址或約略位置、裝置識別資料、廣告曝光與互動、產品互動、當機記錄及效能等診斷資料，用於廣告、衡量或分析。Google 處理及保存資料的方式見 <a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a>。</p>
       <h3>7. 好友功能</h3>
-      <p>站滿台灣會為帳號配置好友碼，並處理好友邀請、好友關係與送出邀請的次數，以提供好友功能與防止濫用。你可以用系統分享面板向你選擇的對象分享好友碼。收到邀請時，接收者可看見寄件者的好友碼。雙方成為好友後，可以互相取得好友碼、第一枚車站章摘要、已收集的車站章（站名、台灣日期與稀有度）、已點亮的路段與已解鎖的成就。好友功能不揭露即時位置、GPS 座標、精確剪票時間、旅程或聯絡資料，也不讀取手機通訊錄。移除好友後即停止互相存取進度。刪除帳號後會刪除好友關係、待處理邀請與邀請限流紀錄。已失效的好友碼會以不連結帳號的保留值保存，避免重新發給他人。</p>
+      <p>站滿台灣會為帳號配置好友碼，並處理好友邀請、好友關係與送出邀請的次數，以提供好友功能與防止濫用。你可以用系統分享面板向你選擇的對象分享好友碼。收到邀請時，接收者可看見寄件者的好友碼。雙方成為好友後，可以互相查看好友碼、第一枚章的摘要，以及打卡進度，包含各地圖的章（含順便章，顯示地點名稱、台灣日期與稀有度）、已點亮的路段與已解鎖的成就。徒步格子只供本人查看，好友與統計報告都不會取得。好友功能不揭露即時位置、GPS 座標、精確打卡時間、旅程或聯絡資料，也不讀取手機通訊錄。移除好友後即停止互相存取進度。刪除帳號後會刪除好友關係、待處理邀請與邀請限流紀錄。已失效的好友碼會以不連結帳號的保留值保存，避免重新發給他人。</p>
+      <details lang="en">
+        <summary>Friends</summary>
+        <p>Station Taiwan assigns a friend code to your account and processes invitations, friend connections, and how many invitations you send to provide the feature and prevent abuse. You choose who receives your code through the system share sheet. Invitation recipients can see the sender’s friend code. Once both of you are friends, you can see each other’s friend code, first stamp summary, and check-in progress, including stamps from every map (including additional stamps, with place names, local dates in Taiwan, and rarity), revealed routes, and unlocked achievements. Walking tiles are private to your account and are excluded from statistical reports. Friends cannot see your live location, GPS coordinates, exact check-in times, trips, or contact information. The app does not read your phone contacts. Removing a friend ends mutual access to progress. Deleting your account removes your friend connections, pending invitations, and invitation rate-limit records. Retired codes stay reserved without an account link to prevent reassignment.</p>
+      </details>
+      <details lang="ja">
+        <summary>フレンド機能</summary>
+        <p>Station Taiwanはアカウントごとにフレンドコードを発行し、フレンド機能の提供と不正利用の防止のため、招待、フレンド関係、招待の送信回数を処理します。端末の共有機能を使い、相手を選んでコードを共有できます。招待を受け取った人には送信者のコードが表示されます。フレンドになると、お互いのコード、最初のスタンプの概要、チェックインの進捗を確認できます。進捗には各マップのスタンプ（一緒に獲得したスタンプを含み、地点名、台湾時間での日付、レア度を表示）、開放した区間、解除した実績が含まれます。徒歩タイルは本人だけが閲覧でき、フレンドへの公開や統計レポートの対象になりません。現在地、GPS座標、正確なチェックイン時刻、旅程、連絡先情報はフレンドに公開されず、アプリが端末の連絡先を読み取ることもありません。フレンドを削除すると、お互いの進捗閲覧は終了します。アカウントを削除すると、フレンド関係、保留中の招待、招待の送信制限に使う記録が削除されます。無効になったコードは、再発行を防ぐため、アカウントとの関連付けを解除して保持します。</p>
+      </details>
+      <details lang="ko">
+        <summary>친구 기능</summary>
+        <p>Station Taiwan은 계정에 친구 코드를 부여하고, 친구 기능 제공과 악용 방지를 위해 초대, 친구 관계 및 초대 전송 횟수를 처리합니다. 시스템 공유 메뉴에서 대상을 선택해 친구 코드를 공유할 수 있습니다. 초대를 받은 사람은 보낸 사람의 친구 코드를 볼 수 있습니다. 친구가 되면 서로의 친구 코드, 첫 스탬프 요약, 체크인 진행 상황을 볼 수 있습니다. 진행 상황에는 각 지도의 스탬프(함께 받은 스탬프를 포함하며 장소 이름, 대만 현지 날짜, 희귀도가 표시돼요), 밝힌 구간 및 달성한 업적이 포함됩니다. 도보 타일은 본인만 볼 수 있으며 친구에게 공개되지 않고 통계 보고서에도 포함되지 않습니다. 실시간 위치, GPS 좌표, 정확한 체크인 시각, 여행 기록 및 연락처 정보는 친구에게 공개되지 않으며 앱은 휴대전화 주소록을 읽지 않습니다. 친구를 삭제하면 서로의 진행 상황을 더 이상 볼 수 없습니다. 계정을 삭제하면 친구 관계, 대기 중인 초대 및 초대 전송 제한 기록이 삭제됩니다. 만료된 코드는 다른 계정에 다시 부여되지 않도록 계정 연결을 해제한 상태로 보관됩니다.</p>
+      </details>
+
       <h3>8. 徒步探索</h3>
       <p>在徒步地圖按下「開始探索」後，App 才會記錄你走過的格子。探索期間可在背景定位，iOS 會顯示背景定位指示。按下「結束探索」、滿 3 小時或 App 終止時會停止定位。開始探索時，App 可能詢問本機通知權限。若允許通知，App 會排定三小時上限提醒。App 若提前終止，iOS 仍可能在原先排定的時間顯示提醒。</p>
       <p>原始 GPS 座標只在手機記憶體中用來判斷點亮的格子和附近的車站，不會存成檔案或上傳。帳號同步只傳送已點亮的格子識別碼，每格約 100 公尺，沒有時間、行走順序或路線。離線時先把格子存在手機，重新連線後再同步。格子用來顯示探索面積，以及登入同一帳號時還原進度。好友和統計報告不會取得徒步格子。</p>
-      <p>徒步探索期間，若開啟附近車站提醒且 iOS 允許通知，App 會用手機上的定位判斷是否靠近尚未剪票的臺鐵或高鐵站。App 在手機上保留已提醒的站點識別碼和提醒時間，以限制同站提醒頻率及每日則數。你可以在 App 設定關閉附近車站提醒。切換帳號或刪除帳號時，App 會清除這些本機紀錄，以及通知中心已送達和待送的附近車站提醒。</p>
+      <p>徒步探索期間，若開啟附近車站提醒且 iOS 允許通知，App 會在手機上判斷你是否靠近尚未剪票的臺鐵或高鐵站，並由手機發出通知。水平定位誤差超過 150 公尺或精度無效的定位樣本不會觸發提醒。通知顯示依手機定位算出的到車站約略直線距離。App 在手機上保留已提醒的站點識別碼和提醒時間，以限制同站提醒頻率及每日則數。提醒所用的定位和紀錄留在手機。你可以在 App 設定關閉附近車站提醒。切換帳號或刪除帳號時，App 會清除這些本機紀錄，以及通知中心已送達和待送的附近車站提醒。</p>
+      <details lang="en">
+        <summary>Nearby Station Reminders</summary>
+        <p>During walking exploration, if Nearby Station Reminders are on and iOS allows notifications, your phone checks whether you are near an unchecked-in TRA or high-speed rail station and sends the notification locally. Fixes with horizontal accuracy worse than 150 metres or with invalid accuracy do not trigger reminders. The notification shows the approximate straight-line distance to the station calculated from the phone’s location. The app keeps station IDs and reminder times on your phone to limit how often it reminds you about the same station and how many reminders you get per day. The location and records used for reminders stay on your phone. You can turn off Nearby Station Reminders in the app’s settings. Switching or deleting your account clears the local records and any delivered and pending nearby station notifications.</p>
+      </details>
+      <details lang="ja">
+        <summary>近くの駅をお知らせ</summary>
+        <p>徒歩探索中に「近くの駅をお知らせ」が有効で、iOS が通知を許可している場合、端末上で未チェックインの台湾鉄道駅または台湾高速鉄道駅が近くにあるか判定し、端末から通知します。水平測位の誤差が150メートルを超える場合や、精度の値が無効な場合、その測位データでは通知は発生しません。通知には端末の位置情報から計算した駅までのおおよその直線距離が表示されます。同じ駅への通知頻度と1日の通知件数を制限するため、通知した駅の ID と時刻を端末に記録します。通知に使う位置情報と記録は端末内に留まります。アプリの設定からこの通知をオフにできます。アカウントの切り替えや削除時には、端末内の記録と、通知センターの配信済みおよび配信待ちの駅通知を消去します。</p>
+      </details>
+      <details lang="ko">
+        <summary>근처 역 알림</summary>
+        <p>도보 탐험 중에 ‘근처 역 알림’이 켜져 있고 iOS에서 알림을 허용하면, 휴대전화에서 아직 체크인하지 않은 타이완 철도역이나 고속철도역이 가까이 있는지 확인하고 알림을 보내요. 수평 위치 오차가 150m를 넘거나 정확도 값이 유효하지 않은 측정값으로는 알림이 발생하지 않아요. 알림에는 휴대전화 위치로 계산한 역까지의 대략적인 직선 거리가 표시돼요. 같은 역의 알림 빈도와 하루 알림 수를 제한하기 위해 알림을 보낸 역 ID와 시간을 휴대전화에 저장해요. 알림에 쓰이는 위치와 기록은 휴대전화에만 남아요. 앱 설정에서 근처 역 알림을 끌 수 있어요. 계정을 전환하거나 삭제하면 휴대전화의 기록과 알림 센터에 전달되었거나 대기 중인 근처 역 알림을 지워요.</p>
+      </details>
       <p>App 會將徒步資料目錄標示為排除備份。刪除 App 會移除本機格子。已同步的格子會保留在帳號中。要一併刪除伺服器與本機的帳號徒步進度，可在 App 的「設定」選擇「刪除帳號和所有資料」。</p>
+
+      <h3>9. 便利商店地圖資料</h3>
+      <p>便利商店地圖使用 OpenStreetMap 的店點及路名，並用公開的政府分公司登記、稅籍及門牌資料補入門市、核對歇業。這些政府資料採政府資料開放授權條款第 1 版。合併後的目錄依 ODbL 1.0 提供並標示 © OpenStreetMap contributors。1.1 版收錄 15,199 筆現役門市供打卡。58 筆歇業店點保留原地點識別碼，供已取得的章繼續顯示，並停止提供打卡。這份目錄使用公開地圖及門市資料。 <a href="https://www.openstreetmap.org/copyright">OpenStreetMap 署名</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> · <a href="https://data.gov.tw/license">政府資料開放授權條款</a></p>
+      <details lang="en">
+        <summary>Convenience store map data</summary>
+        <p>The convenience store map uses OpenStreetMap store locations and road names. Public government branch registrations, tax records, and address data are used to add stores and verify closures. These government datasets are available under Taiwan’s Open Government Data License, Version 1.0. The combined catalog is available under ODbL 1.0 and credits © OpenStreetMap contributors. Version 1.1 includes 15,199 active stores for check-ins. The original IDs of 58 closed stores are kept so previously earned stamps can still be displayed. Closed stores are no longer available for check-ins. The catalog uses public map and store data. <a href="https://www.openstreetmap.org/copyright">OpenStreetMap attribution</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> · <a href="https://data.gov.tw/license">Open Government Data License</a></p>
+      </details>
+      <details lang="ja">
+        <summary>コンビニマップのデータ</summary>
+        <p>コンビニマップには OpenStreetMap の店舗位置と道路名を使用しています。政府が公開する支店登記、税務登録、住所データを使い、店舗を追加し、閉店を確認しています。これらの政府データは、台湾の政府オープンデータ利用許諾第1版に基づいて提供されています。統合したデータは ODbL 1.0 に基づき、© OpenStreetMap contributors と表示しています。バージョン1.1では、営業中の15,199店舗でチェックインできます。閉店した58店舗はチェックイン対象から外し、取得済みのスタンプを引き続き表示できるよう元のスポット ID を保持しています。このデータには公開の地図データと店舗情報を使用しています。 <a href="https://www.openstreetmap.org/copyright">OpenStreetMap の著作権表示</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> · <a href="https://data.gov.tw/license">政府オープンデータ利用許諾</a></p>
+      </details>
+      <details lang="ko">
+        <summary>편의점 지도 데이터</summary>
+        <p>편의점 지도에는 OpenStreetMap의 매장 위치와 도로명을 사용해요. 정부가 공개한 지점 등록, 세무 등록, 주소 자료를 활용해 매장을 추가하고 폐업 여부를 확인해요. 이러한 공공 데이터는 타이완 정부 공개 데이터 이용 허락 제1판에 따라 제공돼요. 통합 목록은 ODbL 1.0에 따라 제공되며 © OpenStreetMap contributors를 표시해요. 1.1 버전에서는 영업 중인 매장 15,199곳에서 체크인할 수 있어요. 폐업한 매장 58곳은 체크인 대상에서 제외돼요. 이미 받은 스탬프를 계속 표시할 수 있도록 기존 장소 ID는 보관해요. 이 목록에는 공개 지도 및 매장 데이터를 사용해요. <a href="https://www.openstreetmap.org/copyright">OpenStreetMap 출처 표시</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> · <a href="https://data.gov.tw/license">정부 공개 데이터 이용 허락</a></p>
+      </details>
     </section>
 
     <hr>
@@ -253,7 +315,7 @@
       <h3>1. 服務供應商</h3>
       <p>Supabase 代為處理帳號驗證、資料儲存與後端運算。Apple 提供使用 Apple 登入、App Attest 裝置驗證和推播服務。Google 提供 AdMob 廣告服務。這些服務各自處理的資料與用途如第一節所述。</p>
       <h3>2. 彙總統計報告</h3>
-      <p>我們可能向觀光單位或旅遊業者等合作夥伴提供或銷售去識別化的彙總報告，例如各車站每月有效到站的人數及剪票次數。我們只提供達到至少 50 個不同帳號的分組，並在統計期間結束後至少延後一個月對外發布。報告只包含彙總數字，不包含個別帳號、個人行蹤、精確 GPS、近期定位樣本或裝置驗證資料。我們不出售個人資料。</p>
+      <p>我們可能向觀光單位或旅遊業者等合作夥伴提供或銷售去識別化的彙總報告，涵蓋台鐵、高鐵、捷運與輕軌、郵局、景點、古蹟與建築、公車站、警察局、消防局及便利商店，統計各地點每月有效打卡的人數和次數。徒步格子不納入報告。我們只提供達到至少 50 個不同帳號的分組，並在統計期間結束後至少延後一個月對外發布。報告只包含彙總數字，不包含個別帳號、個人行蹤、精確 GPS、近期定位樣本或裝置驗證資料。我們不出售個人資料。</p>
       <p>你可在「設定」關閉「用於統計報告」。設定同步到伺服器後，帳號的紀錄便會從之後產生的彙總報告中排除。關閉此選項後，App 仍會依第一節所述記錄產品事件，用於改善產品。</p>
       <h3>3. 你主動發起的分享</h3>
       <p>你可用 iOS 分享面板把分享卡圖片交給你選擇的 App。Instagram 限時動態的專用按鈕在 Meta App ID 設定好前會隱藏。啟用後，只有在你主動點選時，App 才會把分享卡圖片交給 Instagram。接收圖片的服務會依其隱私權政策處理。</p>
